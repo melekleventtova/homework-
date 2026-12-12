@@ -1,32 +1,15 @@
-﻿using System.Reflection;
+﻿//задача 1 част 1
 
-List<string> input = Console.ReadLine().Split(' ').ToList();
-List<int> numbers = new List<int>();
-foreach(string item in input)
+string word = Console.ReadLine();
+int n = int.Parse(Console.ReadLine());
+string result = "";
+for (int i = 0; i < n; i++)
 {
-    numbers.Add(int.Parse(item));
-
-}
-for(int i = 0; i < numbers.Count; i++)
-{
-    Console.WriteLine(numbers[i]);
-}
-Console.WriteLine(" брой на всички числа: " + numbers.Count);
-List<int> newList = new List<int>();
-foreach(int number in numbers)
-{
-    if (number > 0 && number % 2 == 0 && !newList.Contains(number));
+    if (i > 0)
     {
-        newList.Add(number);
+
+        result += " - ";
     }
+    result += word;
 }
-Console.WriteLine("избрани числа: "+string.Join(",",newList));
-int sum = 0;
-foreach(int number in newList)
-{
-    sum += number;
-}
-Console.WriteLine(" брой на избеаните числа: " + newList.Count);
-Console.WriteLine(" сумата на избраните числа е "+ sum);
-
-
+Console.WriteLine(result);
